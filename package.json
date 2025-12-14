@@ -1,0 +1,14 @@
+{
+  "name": "node-proxy-server",
+  "version": "1.0.0",
+  "description": "A simple Node.js proxy server that blocks incoming connections from specific servers.",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "http-proxy": "^1.18.1"
+  },
+  "author": "Your Name",
+  "license": "MIT"
+}
